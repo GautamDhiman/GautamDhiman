@@ -13,14 +13,10 @@ I mostly build backend systems in Python, with some Node.js on the side.
 
 ## Stats
 
-![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GautamDhiman&theme=github#gh-light-mode-only)
-![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GautamDhiman&theme=github_dark#gh-dark-mode-only)
-![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GautamDhiman&theme=github#gh-light-mode-only)
-![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GautamDhiman&theme=github_dark#gh-dark-mode-only)
-![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GautamDhiman&theme=github#gh-light-mode-only)
-![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GautamDhiman&theme=github_dark#gh-dark-mode-only)
-![Contribution streak](https://streak-stats.demolab.com?user=GautamDhiman&hide_border=true&theme=default#gh-light-mode-only)
-![Contribution streak](https://streak-stats.demolab.com?user=GautamDhiman&hide_border=true&theme=dark#gh-dark-mode-only)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GautamDhiman&amp;theme=github_dark"><img alt="Profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GautamDhiman&amp;theme=github"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GautamDhiman&amp;theme=github_dark"><img alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GautamDhiman&amp;theme=github"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GautamDhiman&amp;theme=github_dark"><img alt="Repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GautamDhiman&amp;theme=github"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=GautamDhiman&amp;hide_border=true&amp;theme=dark"><img alt="Contribution streak" src="https://streak-stats.demolab.com?user=GautamDhiman&amp;hide_border=true&amp;theme=default"></picture>
 
 ## Elsewhere
 
