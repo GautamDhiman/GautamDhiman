@@ -1,10 +1,16 @@
-## How many stalkers I have
- 
-<img src="https://gpvc.arturio.dev/GautamDhiman" alt="Profile views"/>
+# Hi, I'm Gautam 👋
 
-## GitHub fanatic 
+Software Engineer at Ownwell ([@theRealAppeal](https://github.com/theRealAppeal)), based in Bengaluru. Previously at Delhivery and Practo.
 
-[![Gautam's GitHub stats](https://github-readme-stats.vercel.app/api?username=GautamDhiman&show_icons=true&icon_color=586069&text_color=586069&bg_color=fff&line_height=30&hide_title=true&title_color=0366d6)](https://github.com/anuraghazra/github-readme-stats)
+I mostly build backend systems in Python, with some Node.js on the side.
 
-## LeetCode forever! ([profile](https://leetcode.com/gtmdhiman/))
-[![Gautam's LeetCode stats](https://leetcode-stats-six.vercel.app/?username=gtmdhiman&theme=dark)](https://github.com/KnlnKS/leetcode-stats)
+## Projects
+
+- [ado-cli](https://github.com/GautamDhiman/ado-cli): command-line tool for Azure DevOps work item management
+- [ElevatorX](https://github.com/GautamDhiman/ElevatorX): elevator system design
+- [ParkEase](https://github.com/GautamDhiman/ParkEase): parking lot app
+- [InnVentory](https://github.com/GautamDhiman/InnVentory): hotel inventory management
+
+## Elsewhere
+
+- [LeetCode](https://leetcode.com/gtmdhiman/)
